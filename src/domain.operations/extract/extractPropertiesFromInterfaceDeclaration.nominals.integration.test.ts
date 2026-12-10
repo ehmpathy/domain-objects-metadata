@@ -1,6 +1,6 @@
 import ts, { isInterfaceDeclaration } from 'typescript';
 
-import { DomainObjectPropertyType } from '@src/domain.objects';
+import { DomainObjectPropertyType } from '@/src/domain.objects';
 
 import { extractPropertiesFromInterfaceDeclaration } from './extractPropertiesFromInterfaceDeclaration';
 import { knownNominals } from './knownNominals';

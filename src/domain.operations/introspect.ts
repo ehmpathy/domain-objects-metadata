@@ -1,6 +1,6 @@
 import ts from 'typescript';
 
-import type { DomainObjectMetadata } from '@src/domain.objects';
+import type { DomainObjectMetadata } from '@/src/domain.objects';
 
 import { extractRelevantProgramSourceFiles } from './extractRelevantProgramSourceFiles';
 import { getHydratedDomainObjectMetadatasFromFiles } from './hydrate/getHydratedDomainObjectMetadatasFromFiles';

@@ -1,4 +1,4 @@
-import { DomainObjectPropertyType } from '@src/domain.objects';
+import { DomainObjectPropertyType } from '@/src/domain.objects';
 
 /**
  * .what = registry of known branded nominal types and their base primitive types

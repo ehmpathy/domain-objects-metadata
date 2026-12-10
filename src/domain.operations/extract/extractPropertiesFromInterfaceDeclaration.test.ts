@@ -2,7 +2,7 @@ import { BadRequestError, UnexpectedCodePathError } from 'helpful-errors';
 import { getError } from 'test-fns';
 import ts, { isInterfaceDeclaration } from 'typescript';
 
-import { DomainObjectPropertyType } from '@src/domain.objects';
+import { DomainObjectPropertyType } from '@/src/domain.objects';
 
 import { extractPropertiesFromInterfaceDeclaration } from './extractPropertiesFromInterfaceDeclaration';
 

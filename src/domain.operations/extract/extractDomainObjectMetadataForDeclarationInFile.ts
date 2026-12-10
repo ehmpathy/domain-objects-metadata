@@ -9,7 +9,7 @@ import {
 import {
   DomainObjectMetadata,
   type DomainObjectVariant,
-} from '@src/domain.objects';
+} from '@/src/domain.objects';
 
 import { extractClassExtendsWhat } from './extractClassExtendsWhat';
 import { extractPropertiesFromInterfaceDeclaration } from './extractPropertiesFromInterfaceDeclaration';

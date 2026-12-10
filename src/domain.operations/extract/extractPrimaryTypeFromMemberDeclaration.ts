@@ -1,8 +1,8 @@
 import { BadRequestError, UnexpectedCodePathError } from 'helpful-errors';
 import { SyntaxKind, type TypeElement } from 'typescript';
 
-import type { DomainObjectPropertyType } from '@src/domain.objects';
-import type { ASTInterfacePropertyType } from '@src/domain.objects/ASTInterfacePropertyType';
+import type { DomainObjectPropertyType } from '@/src/domain.objects';
+import type { ASTInterfacePropertyType } from '@/src/domain.objects/ASTInterfacePropertyType';
 
 import { extractHomogeneousUnionMetadata } from './extractHomogeneousUnionMetadata';
 import { isNullTypeNode } from './isNullTypeNode';

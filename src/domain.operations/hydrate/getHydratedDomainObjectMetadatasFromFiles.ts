@@ -13,11 +13,11 @@ import {
   DomainObjectPropertyMetadata,
   DomainObjectPropertyType,
   DomainObjectReferenceMetadata,
-} from '@src/domain.objects';
-import { extractDomainObjectMetadataForDeclarationInFile } from '@src/domain.operations/extract/extractDomainObjectMetadataForDeclarationInFile';
-import { extractEnumMetadataFromEnumDeclaration } from '@src/domain.operations/extract/extractEnumMetadataFromEnumDeclaration';
-import { extractNominalMetadataFromAliasDeclaration } from '@src/domain.operations/extract/extractNominalMetadataFromAliasDeclaration';
-import { isAClassDecorationWhichExtendsDomainObject } from '@src/domain.operations/extract/isAClassDeclarationWhichExtendsDomainObject';
+} from '@/src/domain.objects';
+import { extractDomainObjectMetadataForDeclarationInFile } from '@/src/domain.operations/extract/extractDomainObjectMetadataForDeclarationInFile';
+import { extractEnumMetadataFromEnumDeclaration } from '@/src/domain.operations/extract/extractEnumMetadataFromEnumDeclaration';
+import { extractNominalMetadataFromAliasDeclaration } from '@/src/domain.operations/extract/extractNominalMetadataFromAliasDeclaration';
+import { isAClassDecorationWhichExtendsDomainObject } from '@/src/domain.operations/extract/isAClassDeclarationWhichExtendsDomainObject';
 
 // hydrate property if needed
 const ensurePropertyIsHydrated = ({

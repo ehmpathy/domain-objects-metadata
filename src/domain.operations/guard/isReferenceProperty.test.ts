@@ -3,7 +3,7 @@ import {
   DomainObjectPropertyType,
   DomainObjectReferenceMetadata,
   DomainObjectVariant,
-} from '@src/domain.objects';
+} from '@/src/domain.objects';
 
 import { isReferenceArrayProperty } from './isReferenceArrayProperty';
 import { isReferenceProperty } from './isReferenceProperty';

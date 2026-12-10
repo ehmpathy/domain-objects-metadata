@@ -1,6 +1,6 @@
 import { SyntaxKind } from 'typescript';
 
-import { DomainObjectPropertyType } from '@src/domain.objects';
+import { DomainObjectPropertyType } from '@/src/domain.objects';
 
 import { extractPrimitiveTypeFromLiteralKind } from './extractPrimitiveTypeFromLiteralKind';
 

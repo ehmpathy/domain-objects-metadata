@@ -4,11 +4,11 @@ import ts from 'typescript';
 import {
   DomainObjectPropertyType,
   DomainObjectVariant,
-} from '@src/domain.objects';
-import { extractRelevantProgramSourceFiles } from '@src/domain.operations/extractRelevantProgramSourceFiles';
-import { isEnumArrayProperty } from '@src/domain.operations/guard/isEnumArrayProperty';
-import { isPrimitiveArrayProperty } from '@src/domain.operations/guard/isPrimitiveArrayProperty';
-import { isReferenceArrayProperty } from '@src/domain.operations/guard/isReferenceArrayProperty';
+} from '@/src/domain.objects';
+import { extractRelevantProgramSourceFiles } from '@/src/domain.operations/extractRelevantProgramSourceFiles';
+import { isEnumArrayProperty } from '@/src/domain.operations/guard/isEnumArrayProperty';
+import { isPrimitiveArrayProperty } from '@/src/domain.operations/guard/isPrimitiveArrayProperty';
+import { isReferenceArrayProperty } from '@/src/domain.operations/guard/isReferenceArrayProperty';
 
 import { getHydratedDomainObjectMetadatasFromFiles } from './getHydratedDomainObjectMetadatasFromFiles';
 

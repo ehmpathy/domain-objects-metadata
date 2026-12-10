@@ -1,6 +1,6 @@
 import { SyntaxKind } from 'typescript';
 
-import { DomainObjectPropertyType } from '@src/domain.objects';
+import { DomainObjectPropertyType } from '@/src/domain.objects';
 
 /**
  * .what = maps a literal SyntaxKind to its base DomainObjectPropertyType

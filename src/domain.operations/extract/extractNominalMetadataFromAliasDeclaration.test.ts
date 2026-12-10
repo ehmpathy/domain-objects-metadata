@@ -1,6 +1,6 @@
 import ts, { isTypeAliasDeclaration } from 'typescript';
 
-import { DomainObjectPropertyType } from '@src/domain.objects';
+import { DomainObjectPropertyType } from '@/src/domain.objects';
 
 import { extractNominalMetadataFromAliasDeclaration } from './extractNominalMetadataFromAliasDeclaration';
 

@@ -1,6 +1,6 @@
 import { SyntaxKind } from 'typescript';
 
-import type { ASTInterfacePropertyType } from '@src/domain.objects/ASTInterfacePropertyType';
+import type { ASTInterfacePropertyType } from '@/src/domain.objects/ASTInterfacePropertyType';
 
 /**
  * .what = checks whether an AST type node represents the `null` type

@@ -2,7 +2,7 @@ import {
   type DomainObjectPropertyMetadata,
   DomainObjectPropertyType,
   type DomainObjectReferenceMetadata,
-} from '@src/domain.objects';
+} from '@/src/domain.objects';
 
 export const isReferenceProperty = (
   property:

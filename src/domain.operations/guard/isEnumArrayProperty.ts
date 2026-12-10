@@ -1,7 +1,7 @@
 import type {
   DomainObjectPropertyMetadata,
   DomainObjectPropertyType,
-} from '@src/domain.objects';
+} from '@/src/domain.objects';
 
 import { getArrayElementKind } from './getArrayElementKind';
 

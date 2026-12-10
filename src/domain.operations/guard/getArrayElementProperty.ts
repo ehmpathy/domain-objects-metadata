@@ -1,7 +1,7 @@
 import {
   type DomainObjectPropertyMetadata,
   DomainObjectPropertyType,
-} from '@src/domain.objects';
+} from '@/src/domain.objects';
 
 /**
  * .what = unwraps the element descriptor of an array property, or null when absent
