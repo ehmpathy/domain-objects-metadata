@@ -1,6 +1,6 @@
 import type { ClassDeclaration } from 'typescript';
 
-import { isOfDomainObjectVariant } from '@src/domain.objects';
+import { isOfDomainObjectVariant } from '@/src/domain.objects';
 
 import { extractClassExtendsWhat } from './extractClassExtendsWhat';
 

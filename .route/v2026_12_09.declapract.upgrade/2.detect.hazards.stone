@@ -1,0 +1,29 @@
+# 2.detect.hazards
+
+## purpose
+
+scan the changes from declapract upgrade to detect hazards that may break tests, cicd, or deployments.
+
+## instructions
+
+1. review git diff for changes introduced by this branch (not missed additions from main):
+   ```sh
+   git diff origin/main...HEAD
+   ```
+
+2. identify hazards in these categories:
+   - **test hazards**: changes that may break unit, integration, or acceptance tests
+   - **cicd hazards**: changes that may break github actions workflows
+   - **path hazards**: renamed or moved files that may break imports
+   - **config hazards**: changed configs that may affect behavior
+
+3. for each hazard, document:
+   - what changed
+   - why it may break
+   - how to verify (test command or manual check)
+
+4. count the `@declapract:review` markers via `rhx declapract.upgrade markers` — while any stands it exits 2 with `bummer dude…`, which here is the count, not a fault. do not address them here: stone `3.0.repair.review.markers` owns them, and its guard refuses passage while any stands.
+
+## emit
+
+emit `2.detect.hazards.yield.md` with the hazard list.

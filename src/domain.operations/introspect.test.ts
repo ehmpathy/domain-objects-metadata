@@ -1,6 +1,6 @@
 import { UnexpectedCodePathError } from 'helpful-errors';
 
-import { DomainObjectPropertyType } from '@src/domain.objects';
+import { DomainObjectPropertyType } from '@/src/domain.objects';
 
 import { isEnumArrayProperty } from './guard/isEnumArrayProperty';
 import { isPrimitiveArrayProperty } from './guard/isPrimitiveArrayProperty';

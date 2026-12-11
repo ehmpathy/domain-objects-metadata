@@ -1,7 +1,7 @@
 import { UnexpectedCodePathError } from 'helpful-errors';
 import ts, { isClassDeclaration } from 'typescript';
 
-import { DomainObjectPropertyType } from '@src/domain.objects';
+import { DomainObjectPropertyType } from '@/src/domain.objects';
 
 import { extractDomainObjectMetadataForDeclarationInFile } from './extractDomainObjectMetadataForDeclarationInFile';
 

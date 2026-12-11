@@ -1,5 +1,5 @@
-import type { DomainObjectPropertyType } from '@src/domain.objects';
-import type { ASTInterfacePropertyType } from '@src/domain.objects/ASTInterfacePropertyType';
+import type { DomainObjectPropertyType } from '@/src/domain.objects';
+import type { ASTInterfacePropertyType } from '@/src/domain.objects/ASTInterfacePropertyType';
 
 import { extractPrimitiveTypeFromAstNodeDeclaration } from './extractPrimitiveTypeFromAstNodeDeclaration';
 

@@ -28,7 +28,6 @@ ignores:
   - rhachet-roles-rhachet
   - "@tsconfig/node20"
   - "@tsconfig/strictest"
-  - "@tsconfig/node-lts-strictest"
   - "@biomejs/biome"
   - esbuild-register
   - "@swc/core"
@@ -36,8 +35,19 @@ ignores:
   - tsx
   - tsc-alias
   - yalc
-  - core-js
   - test-fns
-  - ts-jest
-  - ts-node
   - "@ehmpathy/error-fns"
+  - "@/*"
+  - "@/.*"
+  - rhachet*
+  - declastruct-aws
+  - declastruct-unix-network
+  - type-fns
+  - yaml
+ignorePatterns:
+  - .agent/.actors
+  - .agent/.cache
+  - .temp
+  - .claude
+  - .agent/repo=*
+  - "!.agent/repo=.this"

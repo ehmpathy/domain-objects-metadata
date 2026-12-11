@@ -1,6 +1,6 @@
 import type { InterfaceDeclaration, TypeElement } from 'typescript';
 
-import type { DomainObjectPropertyMetadata } from '@src/domain.objects';
+import type { DomainObjectPropertyMetadata } from '@/src/domain.objects';
 
 import { extractPrimaryTypeFromMemberDeclaration } from './extractPrimaryTypeFromMemberDeclaration';
 import { extractPropertyDefinitionFromAstNode } from './extractPropertyDefinitionFromAstNode';

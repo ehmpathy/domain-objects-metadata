@@ -2,7 +2,7 @@ import {
   DomainObjectPropertyMetadata,
   DomainObjectPropertyType,
   DomainObjectVariant,
-} from '@src/domain.objects';
+} from '@/src/domain.objects';
 
 import { getArrayElementProperty } from './getArrayElementProperty';
 

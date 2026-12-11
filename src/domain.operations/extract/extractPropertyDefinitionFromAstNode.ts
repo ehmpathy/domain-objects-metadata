@@ -6,8 +6,8 @@ import {
   DomainObjectNominalMetadata,
   DomainObjectPropertyMetadata,
   DomainObjectPropertyType,
-} from '@src/domain.objects';
-import type { ASTInterfacePropertyType } from '@src/domain.objects/ASTInterfacePropertyType';
+} from '@/src/domain.objects';
+import type { ASTInterfacePropertyType } from '@/src/domain.objects/ASTInterfacePropertyType';
 
 import { extractHomogeneousUnionMetadata } from './extractHomogeneousUnionMetadata';
 import { extractPrimitiveTypeFromAstNodeDeclaration } from './extractPrimitiveTypeFromAstNodeDeclaration';

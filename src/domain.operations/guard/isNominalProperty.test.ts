@@ -2,7 +2,7 @@ import {
   DomainObjectNominalMetadata,
   DomainObjectPropertyMetadata,
   DomainObjectPropertyType,
-} from '@src/domain.objects';
+} from '@/src/domain.objects';
 
 import { getArrayElementProperty } from './getArrayElementProperty';
 import { isNominalProperty } from './isNominalProperty';

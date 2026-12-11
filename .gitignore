@@ -1,8 +1,11 @@
+**/.claude/scheduled_tasks*
+**/.goals/asks.inventory.jsonl
 *.bak.*
 *.local.json
 *.log
 *.tsbuildinfo
 .agent/.cache/
+.agent/.notes/
 .artifact
 .cache/
 .env
@@ -19,3 +22,4 @@ yalc.lock
 node_modules
 !.test*/**/node_modules
 !.test*/**/node_modules/**
+!.agent/.actors/actor.via.repo=ambient/
