@@ -16,7 +16,7 @@ options:
 
 ## verdict
 
-upheld by the proknow shepherd when it approved the vision on 2026-12-15 ("scope exact; the read sound"). the vision records the choice under open questions, tagged [answered].
+upheld by the maintainer when it approved the vision on 2026-12-15 ("scope exact; the read sound"). the vision records the choice under open questions, tagged [answered].
 
 ## rework: clean
 

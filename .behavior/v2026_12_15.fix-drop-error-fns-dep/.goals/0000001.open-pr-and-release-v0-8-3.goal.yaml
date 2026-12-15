@@ -2,13 +2,14 @@ slug: 'open-pr-and-release-v0-8-3'
 source: 'peer:human'
 status:
   choice: 'blocked'
-  reason: 'commit window blocked at global level (git.commit.uses get); release stamp unset (git.release.uses get); both are sponsor-owned'
+  reason: 'pr credential fails with 401; release stamp unset; both are human-owned'
+updatedAt: '2026-12-15'
 why:
-  ask: 'push and open the pr when the commit window opens, and put the tag, pr, and prod install count in its body; if M1.1.4B is also ready to merge, it goes first and this branch rebases (package.json and lockfile only)'
-  purpose: 'the proknow shepherd needs the slimmer closure released as a tagged version it can consume, and M1.1.4B must not be blocked by this branch'
-  benefit: 'svc-proknow installs five fewer dead packages, and the two releases never collide'
+  ask: 'push and open the pr, and put the tag, pr, and prod install count in its body; a sibling change releases first if both are ready, and this branch then rebases (package.json and lockfile only)'
+  purpose: 'a downstream consumer needs the slimmer closure released as a tagged version, and the sibling change must not be blocked by this branch'
+  benefit: 'downstream consumers install five fewer dead packages, and the two releases never collide'
 what:
   outcome: 'pr open with tag, pr, and prod install count (35 to 30) in its body; v0.8.3 on npm; tag reported'
 how:
-  task: 'commit as fix(deps), stage three files by name, push and open the pr when the window opens, watch ci, release when the stamp is set, report the tag'
-  gate: 'npm lists domain-objects-metadata@0.8.3 and the tag is reported to the shepherd'
+  task: 'commit as fix(deps), push and open the pr, watch ci, release when the stamp is set, report the tag'
+  gate: 'npm lists domain-objects-metadata@0.8.3 and the tag is reported'

@@ -21,7 +21,7 @@ if the human wants the bump shipped, it is a one-line follow-up commit or pr
 
 ## verdict
 
-upheld by the proknow shepherd at vision approval, 2026-12-15: the openrouter bump stays out of this pr.
+upheld by the maintainer at vision approval, 2026-12-15: the openrouter bump stays out of this pr.
 
 ## confidence: 85%
 

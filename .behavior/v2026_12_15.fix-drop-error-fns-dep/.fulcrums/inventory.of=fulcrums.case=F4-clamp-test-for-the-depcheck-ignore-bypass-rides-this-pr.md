@@ -8,7 +8,7 @@ options: (a) add a test that asserts no `.depcheckrc.yml` `ignores` entry is als
 
 ## taken: (a), reversed from an earlier (b)
 
-the earlier call was (b), at 75%, on the shepherd's exact scope. it did not stand through the verification round:
+the earlier call was (b), at 75%, on the maintainer's exact scope. it did not stand through the verification round:
 - the verification stone's own mandate is zero omissions: a behavior with no test is written now, not itemized. case 2 is a critipath, and its bypass route is the defect's own entry route
 - the stone's peer reviewer graded the gap a blocker (`ergo-acceptance-journey-coverage`: "a promise without a test that breaks when the promise breaks"), and the claim "durable clamp itemized as F4" overstated coverage
 - a probe showed the cost is small: `rhx git.repo.test --what lint` passed with the `type-fns` ignore dropped, so the clamp is one ignore line out and one new test file
@@ -24,4 +24,4 @@ the clamp is a second commit, apart from the one-line removal: revert the test f
 
 ## confidence: 70%
 
-the doubt: the shepherd ruled the scope of the wish exact, and this adds a test file and one more ignore removal beyond that. the pr body names it as the one addition, so the shepherd can drop that commit if they want the removal alone.
+the doubt: the maintainer ruled the scope of the wish exact, and this adds a test file and one more ignore removal beyond that. the pr body names it as the one addition, so the maintainer can drop that commit if they want the removal alone.

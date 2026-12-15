@@ -1,15 +1,15 @@
 slug: 'drive-drop-error-fns-dep'
 source: 'peer:human'
 status:
-  choice: 'blocked'
-  reason: 'vision review round 3: both lanes 0 blockers / 0 nitpicks; only human approval remains (rhx route.stone.set --stone 1.vision --as approved)'
-updatedAt: '2026-12-14'
+  choice: 'fulfilled'
+  reason: 'route complete; release waits on the release stamp'
+updatedAt: '2026-12-15'
 why:
   ask: 'hi, please drive'
   purpose: 'fulfill the bound wish: drop the unused @ehmpathy/error-fns prod dep from domain-objects-metadata'
-  benefit: 'svc-proknow and every consumer install five fewer dead packages'
+  benefit: 'every downstream consumer installs five fewer dead packages'
 what:
   outcome: 'dep removed, depcheck guards it, ci green, v0.8.3 released, tag reported'
 how:
-  task: 'drive the route: vision (await human approval), execution, verification'
+  task: 'drive the route: vision, execution, verification'
   gate: 'route.drive reports no next stone; tag v0.8.3 on npm'

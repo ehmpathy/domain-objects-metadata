@@ -10,7 +10,7 @@ options: (a) sweep them in this pr · (b) keep this pr to the one dependency and
 
 ## taken: (b)
 
-- the shepherd ruled the scope of this wish "exact", and the pr title promises one removal
+- the maintainer ruled the scope of this wish "exact", and the pr title promises one removal
 - the prod `typescript` range is a decision about consumers' compilers, and the dev duplicates ripple into the lock for every dev tool. neither is a small clean edit
 - caught as `.dream/v2026_12_15.cleanup.stale-depcheck-ignores-and-loose-dep-ranges.md`, linked into the route's `dreams/`
 
@@ -20,7 +20,7 @@ the clamp test (F4) needs the `type-fns` ignore gone: `type-fns` is a prod depen
 
 ## rework: clean
 
-if the shepherd wants the sweep here, it is a second commit on this branch or a follow-up pr; no part of this pr depends on it.
+if the maintainer wants the sweep here, it is a second commit on this branch or a follow-up pr; no part of this pr depends on it.
 
 ## confidence: 90%
 
