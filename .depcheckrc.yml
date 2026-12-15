@@ -36,13 +36,11 @@ ignores:
   - tsc-alias
   - yalc
   - test-fns
-  - "@ehmpathy/error-fns"
   - "@/*"
   - "@/.*"
   - rhachet*
   - declastruct-aws
   - declastruct-unix-network
-  - type-fns
   - yaml
 ignorePatterns:
   - .agent/.actors

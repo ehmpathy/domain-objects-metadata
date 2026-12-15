@@ -8,9 +8,6 @@ importers:
 
   .:
     dependencies:
-      '@ehmpathy/error-fns':
-        specifier: ^1.3.7
-        version: 1.3.7
       domain-objects:
         specifier: 0.34.0
         version: 0.34.0

@@ -66,7 +66,6 @@
     "test:lint:practs": "git grep --no-color -I -nE '@declapract[:]review' -- . ':(exclude,glob)**/CHANGELOG.md' ':(exclude,glob).route/**' ':(exclude,glob).behavior/**' ; s=$?; [ $s -eq 1 ] && exit 0; [ $s -eq 0 ] && { echo '✋ ConstraintError: a declapract review marker remains in the lines above. an upgrade leaves a marker where it cannot decide for you, so each one is an open ask that would ship unanswered. answer each ask in the code, then delete its marker.' >&2; exit 2; }; echo \"💥 MalfunctionError: git grep failed with exit $s. read the git error above, then fix what it names.\" >&2; exit 1"
   },
   "dependencies": {
-    "@ehmpathy/error-fns": "^1.3.7",
     "domain-objects": "0.34.0",
     "helpful-errors": "1.7.5",
     "type-fns": "1.21.4",
